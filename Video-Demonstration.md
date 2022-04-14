@@ -1,1 +1,1 @@
-You can view a video demonstration of the Influence Maps for Game AI here.
+You can view a video demonstration of the Influence Maps for Game AI [here](https://youtu.be/SeZ9wQwuZnQ).
