@@ -11,3 +11,5 @@ The Propagation Calculation used in this project involves getting the unit type 
  - Defining borders for opposing groups
  - Provide player feedback when navigating enemy territory
  - Provide limits and set restrictions for AI pathfinding
+
+To view the project and see the use of an Influence Map in a tower defense setting, see the video demonstration tab to the right.
